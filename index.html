@@ -373,12 +373,291 @@
 
         <hr class="divider">
 
+        <!-- ARCHIVO FOTOGRÁFICO 35MM (HOJA DE CONTACTO) -->
+        <section class="photo-archive-section" id="archivo-fotografico" aria-labelledby="archive-heading">
+            <div class="archive-header">
+                <div class="archive-title-group">
+                    <h3 id="archive-heading">// ARCHIVO FOTOGRÁFICO</h3>
+                    <span class="archive-stamp">ROLLO 35MM · 13 TOMAS</span>
+                </div>
+                <p class="archive-intro">Retratos de estudio, madrugadas de grabación y noches de flash directo. Tocá cualquier toma para abrirla completa en la mesa de luz.</p>
+            </div>
+
+            <!-- CONTROLES DE ROLLO Y REVELADO -->
+            <div class="archive-controls" role="toolbar" aria-label="Filtros del archivo fotográfico">
+                <div class="archive-filters" role="group" aria-label="Filtrar por sesión">
+                    <button type="button" class="archive-filter-btn is-active" data-filter="all" aria-pressed="true">
+                        TODAS <span class="filter-count">13</span>
+                    </button>
+                    <button type="button" class="archive-filter-btn" data-filter="home-studio" aria-pressed="false">
+                        HOME STUDIO <span class="filter-count">3</span>
+                    </button>
+                    <button type="button" class="archive-filter-btn" data-filter="noche" aria-pressed="false">
+                        NOCHE &amp; BACKSTAGE <span class="filter-count">7</span>
+                    </button>
+                </div>
+
+                <button type="button" class="film-mode-btn" id="film-mode-toggle" aria-pressed="false" title="Alternar entre color original y revelado blanco y negro 35mm">
+                    <i class="fa-solid fa-film" aria-hidden="true"></i>
+                    <span id="film-mode-label">REVELADO: COLOR</span>
+                </button>
+            </div>
+
+            <!-- HOJA DE CONTACTO OSCURA -->
+            <div class="contact-sheet" id="contact-sheet">
+                <div class="tape-piece tape-sheet-left" aria-hidden="true"></div>
+                <div class="tape-piece tape-sheet-right" aria-hidden="true"></div>
+
+                <div class="film-rail film-rail-top" aria-hidden="true">
+                    <span class="film-edge-code">SINAKA 400 TX</span>
+                    <span class="film-edge-code">BUENOS AIRES · ARCHIVO</span>
+                    <span class="film-edge-code">SAFETY FILM 35MM</span>
+                </div>
+
+                <div class="contact-grid" id="contact-grid">
+                    <!-- 1. Retrato editorial principal -->
+                    <a href="image/5.jpeg" class="proof-card proof-hero" data-category="estudio" data-frame="1A" data-title="Perfil de calle" data-roll="Sesión retrato">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/5.jpeg" alt="Nahuel Sinaka de perfil con anteojos oscuros y buzo camuflado frente a una puerta de madera" width="2528" height="1686" style="object-position: center 28%;">
+                                <span class="proof-select-mark" aria-hidden="true">SELECCIÓN</span>
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">1A</span>
+                                <span class="proof-title">Perfil de calle</span>
+                                <span class="proof-tag">Retrato</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 2. Retrato estudio solo -->
+                    <a href="image/6.jpeg" class="proof-card proof-hero-side" data-category="estudio" data-frame="2A" data-title="Estudio · Solo" data-roll="Sesión retrato">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/6.jpeg" alt="Nahuel Sinaka ajustándose lentes sin marco con remera negra estampada en estudio" width="768" height="965" style="object-position: center 65%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">2A</span>
+                                <span class="proof-title">Estudio · Solo</span>
+                                <span class="proof-tag">Retrato</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 3. Retrato estudio dúo -->
+                    <a href="image/1.jpeg" class="proof-card proof-portrait" data-category="estudio" data-frame="3A" data-title="Estudio · Dúo" data-roll="Sesión retrato">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/1.jpeg" alt="Nahuel Sinaka junto a colaborador posando con lentes y gorra sobre fondo blanco de estudio" width="960" height="1280" style="object-position: center 72%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">3A</span>
+                                <span class="proof-title">Estudio · Dúo</span>
+                                <span class="proof-tag">Retrato</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 4. Calle 779 crew -->
+                    <a href="image/9.jpg" class="proof-card proof-portrait" data-category="noche" data-frame="4A" data-title="Puerta 779 · Crew" data-roll="Flash nocturno">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/9.jpg" alt="Nahuel Sinaka y su crew posando con flash directo de noche frente a la persiana metálica 779" width="1440" height="2160" style="object-position: center 30%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">4A</span>
+                                <span class="proof-title">Puerta 779</span>
+                                <span class="proof-tag">Noche</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 5. Backstage vertical Tártaro -->
+                    <a href="image/8.jpg" class="proof-card proof-portrait" data-category="noche" data-frame="5A" data-title="Backstage · Tártaro" data-roll="Flash nocturno">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/8.jpg" alt="Nahuel Sinaka con bandana negra junto a colaborador en backstage bajo el mural Tártaro" width="1440" height="2160" style="object-position: center 62%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">5A</span>
+                                <span class="proof-title">Mural Tártaro</span>
+                                <span class="proof-tag">Backstage</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 6. Backstage flash dúo horizontal -->
+                    <a href="image/7.jpg" class="proof-card proof-wide-half" data-category="noche" data-frame="6A" data-title="Noche de show · Dúo" data-roll="Flash nocturno">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/7.jpg" alt="Nahuel Sinaka y colaborador iluminados por luces azules y rojas en noche de show" width="2160" height="1440" loading="lazy" decoding="async" style="object-position: center 22%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">6A</span>
+                                <span class="proof-title">Noche de show · Dúo</span>
+                                <span class="proof-tag">Backstage</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 7. Camarín entre tomas -->
+                    <a href="image/10.jpg" class="proof-card proof-wide-half" data-category="noche" data-frame="7A" data-title="Camarín · Entre tomas" data-roll="Flash nocturno">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/10.jpg" alt="Nahuel Sinaka sonriendo en el sillón de cuero del camarín durante un descanso" width="2160" height="1440" loading="lazy" decoding="async" style="object-position: center 22%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">7A</span>
+                                <span class="proof-title">Camarín · Entre tomas</span>
+                                <span class="proof-tag">Backstage</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 8. Home studio luz violeta -->
+                    <a href="image/2.jpeg" class="proof-card proof-studio-lead" data-category="home-studio" data-frame="8A" data-title="Sesión nocturna" data-roll="Home studio">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/2.jpeg" alt="Nahuel Sinaka con auriculares trabajando de madrugada frente a la computadora en luz violeta" width="1200" height="1600" loading="lazy" decoding="async" style="object-position: center 42%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">8A</span>
+                                <span class="proof-title">Sesión nocturna</span>
+                                <span class="proof-tag">Studio</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 9. Sesión casera crew -->
+                    <a href="image/3.jpeg" class="proof-card proof-portrait" data-category="home-studio" data-frame="9A" data-title="Sesión casera" data-roll="Home studio">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/3.jpeg" alt="Nahuel Sinaka y amigos alrededor del escritorio de grabación en sesión casera" width="2268" height="4032" loading="lazy" decoding="async" style="object-position: center 54%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">9A</span>
+                                <span class="proof-title">Sesión casera</span>
+                                <span class="proof-tag">Studio</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 10. Grabando en casa -->
+                    <a href="image/4.jpeg" class="proof-card proof-portrait" data-category="home-studio" data-frame="10A" data-title="Grabando en casa" data-roll="Home studio">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/4.jpeg" alt="Segunda toma de la sesión en home studio con el proyecto de audio abierto en pantalla" width="2268" height="4032" loading="lazy" decoding="async" style="object-position: center 54%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">10A</span>
+                                <span class="proof-title">Home studio</span>
+                                <span class="proof-tag">Studio</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 11. Sillón backstage -->
+                    <a href="image/13.jpg" class="proof-card proof-wide-third proof-mobile-full" data-category="noche" data-frame="11A" data-title="Sillón backstage" data-roll="Flash nocturno">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/13.jpg" alt="Nahuel Sinaka sentado en el sillón del backstage junto a compañero con camiseta violeta" width="2160" height="1440" loading="lazy" decoding="async" style="object-position: center 30%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">11A</span>
+                                <span class="proof-title">Sillón backstage</span>
+                                <span class="proof-tag">Backstage</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 12. Pausa en el camarín -->
+                    <a href="image/11.jpg" class="proof-card proof-wide-third" data-category="noche" data-frame="12A" data-title="Pausa en el camarín" data-roll="Flash nocturno">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/11.jpg" alt="Retrato cercano con flash en el sillón del camarín durante una pausa" width="2160" height="1440" loading="lazy" decoding="async" style="object-position: center 20%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">12A</span>
+                                <span class="proof-title">En el camarín</span>
+                                <span class="proof-tag">Backstage</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+
+                    <!-- 13. Mesa de backstage -->
+                    <a href="image/12.jpg" class="proof-card proof-wide-third" data-category="noche" data-frame="13A" data-title="Mesa de backstage" data-roll="Flash nocturno">
+                        <figure class="proof-figure">
+                            <div class="proof-frame">
+                                <img src="image/12.jpg" alt="Plano abierto del backstage con sillón negro, mesa y luces azules de club" width="2160" height="1440" loading="lazy" decoding="async" style="object-position: center 18%;">
+                            </div>
+                            <figcaption class="proof-caption">
+                                <span class="proof-frame-num">13A</span>
+                                <span class="proof-title">Sillón y mesa</span>
+                                <span class="proof-tag">Backstage</span>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </div>
+
+                <div class="film-rail film-rail-bottom" aria-hidden="true">
+                    <span class="film-edge-code">HOJA DE CONTACTO · VOL. 1</span>
+                    <span class="film-edge-code" id="sheet-visible-status">13 / 13 TOMAS EN ROLLO</span>
+                    <span class="film-edge-code">NS-90S-ARCHIVE</span>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
         <!-- FOOTER -->
         <footer class="typewriter-footer">
             <p>(C) 2026 NAHUEL SINAKA MUSIC. ALL RIGHTS RESERVED. UNAUTHORIZED DUPLICATION IS A VIOLATION OF APPLICABLE LAWS.</p>
             <p>Desarrollado por <a href="https://www.juanmartinbarrientos.com" target="_blank">Juan Martin</a></p>
         </footer>
 
+    </div>
+
+    <!-- Lightbox / Mesa de Luz 35mm -->
+    <div id="photo-lightbox" class="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+        <div class="lightbox-backdrop" data-lightbox-close></div>
+        <div class="lightbox-dialog">
+            <div class="lightbox-topbar">
+                <div class="lightbox-meta">
+                    <span class="lightbox-frame-badge" id="lightbox-frame">1A</span>
+                    <span class="lightbox-counter" id="lightbox-counter">1 / 13</span>
+                    <span class="lightbox-roll" id="lightbox-roll">Sesión retrato</span>
+                </div>
+                <div class="lightbox-top-actions">
+                    <button type="button" class="lightbox-ctrl-btn" id="lightbox-film-toggle" aria-pressed="false" title="Alternar color y blanco y negro">
+                        <i class="fa-solid fa-film" aria-hidden="true"></i>
+                        <span id="lightbox-film-label">COLOR</span>
+                    </button>
+                    <button type="button" class="lightbox-ctrl-btn lightbox-close-btn" id="lightbox-close" aria-label="Cerrar visor de fotos">
+                        [ CERRAR <i class="fa-solid fa-xmark" aria-hidden="true"></i> ]
+                    </button>
+                </div>
+            </div>
+
+            <div class="lightbox-stage">
+                <button type="button" class="lightbox-nav-btn lightbox-prev" id="lightbox-prev" aria-label="Foto anterior">
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
+
+                <figure class="lightbox-figure">
+                    <img id="lightbox-img" src="image/5.jpeg" alt="Nahuel Sinaka de perfil con anteojos oscuros y buzo camuflado frente a una puerta de madera" loading="lazy" decoding="async">
+                    <figcaption class="lightbox-caption">
+                        <strong id="lightbox-title">Perfil de calle</strong>
+                        <span id="lightbox-desc">Nahuel Sinaka de perfil con anteojos oscuros y buzo camuflado frente a una puerta de madera</span>
+                    </figcaption>
+                </figure>
+
+                <button type="button" class="lightbox-nav-btn lightbox-next" id="lightbox-next" aria-label="Foto siguiente">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <div class="lightbox-strip" id="lightbox-strip" role="listbox" aria-label="Tira de negativos"></div>
+        </div>
     </div>
 
     <!-- Toast Copy -->

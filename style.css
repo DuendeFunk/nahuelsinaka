@@ -197,7 +197,7 @@ a {
 .right-col { flex: 1.2; display: flex; flex-direction: column; gap: 2rem; }
 
 /* TYPEWRITER & DOSSIER BOX */
-.typewriter-box h3, .links-section h3, .crt-video-section h3, .news-section h3 {
+.typewriter-box h3, .links-section h3, .crt-video-section h3, .news-section h3, .photo-archive-section h3 {
     font-family: 'Bebas Neue', sans-serif;
     font-size: 1.8rem;
     border-bottom: 2px solid var(--ink-black);
@@ -767,6 +767,665 @@ a {
     border-color: #c13584;
 }
 
+/* =========================================================
+   ARCHIVO FOTOGRÁFICO 35MM / HOJA DE CONTACTO & MESA DE LUZ
+   ========================================================= */
+.photo-archive-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+    width: 100%;
+}
+
+.archive-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.archive-title-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.archive-title-group h3 {
+    margin-bottom: 0;
+}
+
+.archive-stamp {
+    font-family: 'Special Elite', monospace;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: var(--stamp-red);
+    border: 2px dashed var(--stamp-red);
+    padding: 3px 10px;
+    letter-spacing: 1.5px;
+    transform: rotate(-1.5deg);
+    background: rgba(194, 26, 9, 0.05);
+    display: inline-block;
+}
+
+.archive-intro {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--ink-black);
+    max-width: 66ch;
+}
+
+/* CONTROLES DE FILTRO & REVELADO */
+.archive-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.archive-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.archive-filter-btn,
+.film-mode-btn {
+    appearance: none;
+    background: rgba(255, 255, 255, 0.48);
+    color: var(--ink-black);
+    border: 2px solid var(--ink-black);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.08rem;
+    letter-spacing: 1.2px;
+    padding: 6px 12px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.18);
+}
+
+.archive-filter-btn:hover,
+.film-mode-btn:hover {
+    transform: translateY(-2px);
+    background: var(--ink-black);
+    color: var(--bg-paper);
+}
+
+.archive-filter-btn:focus-visible,
+.film-mode-btn:focus-visible,
+.proof-card:focus-visible,
+.lightbox-ctrl-btn:focus-visible,
+.lightbox-nav-btn:focus-visible,
+.lightbox-thumb:focus-visible {
+    outline: 3px solid var(--stamp-red);
+    outline-offset: 2px;
+}
+
+.archive-filter-btn.is-active {
+    background: var(--ink-black);
+    color: var(--bg-paper);
+    box-shadow: 3px 3px 0 var(--stamp-red);
+}
+
+.filter-count {
+    font-family: 'Special Elite', monospace;
+    font-size: 0.78rem;
+    padding: 1px 5px;
+    background: rgba(0, 0, 0, 0.1);
+    color: inherit;
+    font-variant-numeric: tabular-nums;
+}
+
+.archive-filter-btn.is-active .filter-count,
+.archive-filter-btn:hover .filter-count {
+    background: var(--stamp-red);
+    color: #ffffff;
+}
+
+.film-mode-btn {
+    border-style: dashed;
+    border-color: var(--stamp-red);
+    color: var(--stamp-red);
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.film-mode-btn:hover {
+    background: var(--stamp-red);
+    border-color: var(--stamp-red);
+    color: #ffffff;
+}
+
+.film-mode-btn.is-bw {
+    background: var(--ink-black);
+    border-style: solid;
+    border-color: var(--ink-black);
+    color: var(--tape-yellow);
+    box-shadow: 3px 3px 0 var(--stamp-red);
+}
+
+/* HOJA DE CONTACTO 35MM */
+.contact-sheet {
+    position: relative;
+    background: #151412;
+    color: #f0e9dc;
+    border: 2px solid var(--ink-black);
+    padding: 0;
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.25);
+    margin-top: 0.35rem;
+}
+
+.tape-sheet-left {
+    top: -11px;
+    left: 28px;
+    width: 84px;
+    height: 22px;
+    transform: rotate(-3deg);
+    background: rgba(220, 210, 180, 0.82);
+    z-index: 4;
+}
+
+.tape-sheet-right {
+    top: -11px;
+    right: 28px;
+    width: 84px;
+    height: 22px;
+    transform: rotate(2.5deg);
+    background: rgba(220, 210, 180, 0.82);
+    z-index: 4;
+}
+
+/* RIELES DE PERFORACIÓN 35MM */
+.film-rail {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 10px 18px;
+    background-color: #0e0d0c;
+    position: relative;
+}
+
+.film-rail-top {
+    padding-top: 26px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='12' viewBox='0 0 34 12'%3E%3Crect x='9' y='2' width='16' height='8' rx='1.5' fill='%233b362f'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-position: 10px 8px;
+    background-size: 34px 12px;
+}
+
+.film-rail-bottom {
+    padding-bottom: 26px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='12' viewBox='0 0 34 12'%3E%3Crect x='9' y='2' width='16' height='8' rx='1.5' fill='%233b362f'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-position: 10px calc(100% - 8px);
+    background-size: 34px 12px;
+}
+
+.film-edge-code {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.92rem;
+    letter-spacing: 2px;
+    color: #d8a64b;
+    font-variant-numeric: tabular-nums;
+}
+
+/* GRILLA ASIMÉTRICA DE 12 COLUMNAS */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 14px;
+    padding: 16px 18px;
+    align-items: stretch;
+}
+
+/* TARJETA / TOMA INDIVIDUAL */
+.proof-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    text-decoration: none;
+    color: #f0e9dc;
+    background: #1f1d1a;
+    padding: 7px 7px 10px 7px;
+    border: 2px solid transparent;
+    transition: transform 0.22s ease, border-color 0.22s ease, opacity 0.35s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.proof-card:hover {
+    transform: translateY(-3px);
+    border-color: #d8a64b;
+    z-index: 2;
+}
+
+.proof-card.is-hidden {
+    display: none;
+}
+
+/* Animación sutil de entrada al hacer scroll (siempre visible al 100%, sin destellos) */
+@keyframes proof-enter {
+    from {
+        transform: translateY(14px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.proof-card.is-entering {
+    animation: proof-enter 0.32s ease-out;
+}
+
+.proof-figure {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+    gap: 8px;
+}
+
+.proof-frame {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #0c0b0a;
+    border: 2px solid #ede7da;
+}
+
+.proof-frame img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.38s ease, filter 0.28s ease;
+}
+
+.proof-card:hover .proof-frame img,
+.proof-card:focus-visible .proof-frame img {
+    transform: scale(1.035);
+}
+
+/* Marca de selección tipo lápiz graso rojo de laboratorio en toma principal */
+.proof-hero {
+    border-color: var(--stamp-red);
+}
+
+.proof-hero .proof-frame {
+    border-color: #f0e9dc;
+    box-shadow: inset 0 0 0 2px var(--stamp-red);
+}
+
+.proof-select-mark {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--stamp-red);
+    color: #ffffff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.92rem;
+    letter-spacing: 1.5px;
+    padding: 2px 8px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* MODO REVELADO B&N 35MM */
+.contact-sheet.is-bw .proof-frame img,
+.lightbox-modal.is-bw #lightbox-img,
+.lightbox-modal.is-bw .lightbox-thumb img {
+    filter: grayscale(1) contrast(1.18) brightness(1.02);
+}
+
+/* PIE DE TOMA */
+.proof-caption {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 0 2px;
+    line-height: 1.25;
+}
+
+.proof-frame-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    color: #d8a64b;
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.proof-title {
+    font-family: 'Special Elite', monospace;
+    font-size: 0.84rem;
+    color: #f0e9dc;
+    flex: 1;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.proof-tag {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    color: #b7afa0;
+    flex-shrink: 0;
+}
+
+/* COMPOSICIÓN DESKTOP (12 COLUMNAS SIN HUECOS) */
+.proof-hero {
+    grid-column: span 8;
+}
+.proof-hero .proof-frame {
+    aspect-ratio: 3 / 2;
+}
+
+.proof-hero-side {
+    grid-column: span 4;
+}
+.proof-hero-side .proof-frame {
+    flex: 1;
+    min-height: 220px;
+    aspect-ratio: auto;
+}
+
+.proof-portrait,
+.proof-studio-lead {
+    grid-column: span 4;
+}
+.proof-portrait .proof-frame,
+.proof-studio-lead .proof-frame {
+    aspect-ratio: 3 / 4;
+}
+
+.proof-wide-half {
+    grid-column: span 6;
+}
+.proof-wide-half .proof-frame {
+    aspect-ratio: 3 / 2;
+}
+
+.proof-wide-third {
+    grid-column: span 4;
+}
+.proof-wide-third .proof-frame {
+    aspect-ratio: 3 / 2;
+}
+
+/* RECOMPOSICIÓN DESKTOP POR FILTRO ACTIVO */
+.contact-grid[data-active-filter="noche"] .proof-portrait {
+    grid-column: span 6;
+}
+.contact-grid[data-active-filter="noche"] .proof-portrait .proof-frame {
+    aspect-ratio: 4 / 5;
+}
+
+/* =========================================================
+   LIGHTBOX / MESA DE LUZ 35MM
+   ========================================================= */
+.lightbox-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.lightbox-modal.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.lightbox-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(14, 13, 12, 0.95);
+}
+
+.lightbox-dialog {
+    position: relative;
+    z-index: 2;
+    width: min(1080px, 100vw);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 16px 20px;
+    gap: 12px;
+    color: #f0e9dc;
+}
+
+.lightbox-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: #1a1816;
+    padding: 10px 14px;
+}
+
+.lightbox-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.lightbox-frame-badge {
+    background: var(--stamp-red);
+    color: #ffffff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.05rem;
+    letter-spacing: 1.2px;
+    padding: 2px 9px;
+}
+
+.lightbox-counter {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.15rem;
+    letter-spacing: 1.5px;
+    color: #d8a64b;
+    font-variant-numeric: tabular-nums;
+}
+
+.lightbox-roll {
+    font-family: 'Special Elite', monospace;
+    font-size: 0.85rem;
+    color: #c8bfb0;
+}
+
+.lightbox-top-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lightbox-ctrl-btn {
+    appearance: none;
+    background: #1f1d1a;
+    color: #f0e9dc;
+    border: 1.5px solid #595248;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 1.3px;
+    padding: 6px 12px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.lightbox-ctrl-btn:hover {
+    background: #f0e9dc;
+    color: #141312;
+    border-color: #f0e9dc;
+}
+
+.lightbox-ctrl-btn.is-bw {
+    border-color: var(--tape-yellow);
+    color: var(--tape-yellow);
+}
+
+.lightbox-close-btn {
+    border-color: var(--stamp-red);
+    color: #ffffff;
+    background: var(--stamp-red);
+}
+
+.lightbox-close-btn:hover {
+    background: #e12613;
+    border-color: #e12613;
+    color: #ffffff;
+}
+
+.lightbox-stage {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    position: relative;
+}
+
+.lightbox-figure {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.lightbox-figure img {
+    max-width: 100%;
+    max-height: calc(100% - 48px);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border: 4px solid #f0e9dc;
+    background: #0c0b0a;
+    display: block;
+    transition: opacity 0.16s ease, filter 0.25s ease;
+}
+
+.lightbox-figure img.is-switching {
+    opacity: 0.25;
+}
+
+.lightbox-caption {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    max-width: 62ch;
+}
+
+.lightbox-caption strong {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 1.4px;
+    color: #f0e9dc;
+    font-weight: normal;
+}
+
+.lightbox-caption span {
+    font-family: 'Special Elite', monospace;
+    font-size: 0.84rem;
+    color: #c8bfb0;
+    line-height: 1.35;
+}
+
+.lightbox-nav-btn {
+    appearance: none;
+    background: #1f1d1a;
+    color: #f0e9dc;
+    border: 2px solid #595248;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    cursor: pointer;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+.lightbox-nav-btn:hover {
+    background: var(--stamp-red);
+    border-color: var(--stamp-red);
+    color: #ffffff;
+    transform: scale(1.06);
+}
+
+/* TIRA DE MINIATURAS */
+.lightbox-strip {
+    display: flex;
+    align-items: center;
+    justify-content: safe center;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 10px 12px;
+    background: #1a1816;
+    scrollbar-width: thin;
+    scrollbar-color: var(--stamp-red) #1c1a17;
+}
+
+.lightbox-thumb {
+    appearance: none;
+    border: 2px solid #3f3a33;
+    background: #0c0b0a;
+    padding: 0;
+    width: 56px;
+    height: 42px;
+    flex-shrink: 0;
+    overflow: hidden;
+    cursor: pointer;
+    opacity: 0.58;
+    transition: opacity 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+.lightbox-thumb:hover {
+    opacity: 0.92;
+    transform: translateY(-2px);
+}
+
+.lightbox-thumb.is-current {
+    opacity: 1;
+    border-color: #d8a64b;
+    box-shadow: 0 0 0 1px var(--stamp-red);
+}
+
+.lightbox-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+body.lightbox-open {
+    overflow: hidden;
+}
+
 /* FOOTER */
 .typewriter-footer {
     text-align: center;
@@ -808,15 +1467,186 @@ a {
     .main-title { font-size: 5rem; }
     .vinyl-sleeve { padding: 1.5rem; }
     .polaroid { width: 250px; }
+
+    .contact-grid {
+        gap: 10px;
+        padding: 12px 14px;
+    }
+
+    .proof-tag {
+        display: none;
+    }
+}
+
+@media(max-width: 640px) {
+    .lightbox-dialog {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .lightbox-stage {
+        gap: 0;
+    }
+
+    .lightbox-nav-btn {
+        position: absolute;
+        top: 44%;
+        transform: translateY(-50%);
+        z-index: 5;
+        width: 40px;
+        height: 44px;
+        background: rgba(20, 19, 18, 0.84);
+        border-color: rgba(240, 233, 220, 0.5);
+    }
+
+    .lightbox-nav-btn:hover {
+        transform: translateY(-50%);
+    }
+
+    .lightbox-prev {
+        left: 6px;
+    }
+
+    .lightbox-next {
+        right: 6px;
+    }
+
+    .lightbox-figure img {
+        border-width: 3px;
+        max-height: calc(100% - 56px);
+    }
+
+    .lightbox-strip {
+        justify-content: flex-start;
+    }
+}
+
+@media(max-width: 560px) {
+    .contact-grid,
+    .contact-grid[data-active-filter="home-studio"],
+    .contact-grid[data-active-filter="noche"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .contact-grid .proof-hero,
+    .contact-grid .proof-wide-half,
+    .contact-grid .proof-studio-lead,
+    .contact-grid .proof-mobile-full,
+    .contact-grid[data-active-filter="noche"] .proof-wide-half,
+    .contact-grid[data-active-filter="noche"] .proof-mobile-full {
+        grid-column: span 2;
+    }
+
+    .contact-grid .proof-hero-side,
+    .contact-grid .proof-portrait,
+    .contact-grid .proof-wide-third:not(.proof-mobile-full),
+    .contact-grid[data-active-filter="noche"] .proof-portrait,
+    .contact-grid[data-active-filter="noche"] .proof-wide-third:not(.proof-mobile-full) {
+        grid-column: span 1;
+    }
+
+    .contact-grid .proof-hero-side .proof-frame,
+    .contact-grid .proof-portrait .proof-frame,
+    .contact-grid[data-active-filter="noche"] .proof-portrait .proof-frame {
+        flex: none;
+        min-height: 0;
+        aspect-ratio: 3 / 4;
+    }
+
+    .contact-grid .proof-studio-lead .proof-frame {
+        aspect-ratio: 4 / 3;
+    }
+
+    .contact-grid .proof-wide-third:not(.proof-mobile-full) .proof-frame {
+        aspect-ratio: 4 / 3;
+    }
+
+    .film-rail {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .film-edge-code:nth-child(2) {
+        display: none;
+    }
+
+    .tape-sheet-left,
+    .tape-sheet-right {
+        width: 62px;
+        height: 18px;
+        top: -9px;
+    }
+
+    .tape-sheet-left { left: 14px; }
+    .tape-sheet-right { right: 14px; }
+
+    .archive-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .archive-filters {
+        width: 100%;
+    }
+
+    .archive-filter-btn {
+        flex: 1 1 calc(50% - 0.5rem);
+        justify-content: space-between;
+    }
+
+    .film-mode-btn {
+        width: 100%;
+        justify-content: center;
+    }
 }
 
 @media(max-width: 480px) {
     .main-title { font-size: 4rem; }
-    .typewriter-box h3, .links-section h3, .crt-video-section h3, .news-section h3 { font-size: 1.4rem; }
+    .typewriter-box h3, .links-section h3, .crt-video-section h3, .news-section h3, .photo-archive-section h3 { font-size: 1.4rem; }
     .stamp { font-size: 1rem; }
     .crt-wrapper { padding: 10px; border-width: 5px; }
     .polaroid { width: 100%; max-width: 300px; transform: rotate(0); }
     .news-title { font-size: 1.4rem; }
     .news-clipping { transform: rotate(0); }
     .news-actions { flex-direction: column; }
+
+    .vinyl-sleeve {
+        padding: 1.15rem;
+    }
+
+    .proof-card {
+        padding: 5px 5px 8px 5px;
+    }
+
+    .proof-caption {
+        gap: 5px;
+    }
+
+    .proof-title {
+        font-size: 0.8125rem;
+    }
+
+    .proof-frame-num {
+        font-size: 0.9rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .proof-card,
+    .proof-frame img,
+    .archive-filter-btn,
+    .film-mode-btn,
+    .lightbox-modal,
+    .lightbox-figure img,
+    .lightbox-nav-btn,
+    .lightbox-thumb {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .proof-card.is-entering {
+        animation: none !important;
+    }
 }
